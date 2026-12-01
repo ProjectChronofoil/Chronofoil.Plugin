@@ -103,9 +103,9 @@
       },
       "Unscrambler.XIV": {
         "type": "Direct",
-        "requested": "[7.58.0, )",
-        "resolved": "7.58.0",
-        "contentHash": "1Z1tQimX1vQ2C60btzcSefngGLBjSqmRrVuJCFhM7sNYtd2ECMNtLAIaLlr4J7mucGbwvu1gQqS5FGMCS4OGig=="
+        "requested": "[7.58.1, )",
+        "resolved": "7.58.1",
+        "contentHash": "UHf9lFur9kHoWZKFclpKAdQNYocmUWe87I1Fv1d/4KHxtsgqqyHaNKAFwDTG2u+v512/NDj5EyvGwmB4NDvJRw=="
       },
       "Google.Protobuf": {
         "type": "Transitive",
